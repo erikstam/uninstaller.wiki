@@ -25,10 +25,30 @@ We recommend the graphical tool [Suspicious Package](https://mothersruin.com/sof
 Typically Apps will create files and folders at first launch.
 Typical examples are preference files, caches, and possibly `Application Support` files in the `/Library/` or `~/Library/` folders or more.
 You can trace these manually in several ways:
-* use common sense : look for files with the identifier of the app in the usual places:
- | `~/Library/Preferences/`
- | `~/Library/Application Support/`
- | `/Library/Application Support/`
- | `/Library/LaunchDaemons/`
- | `/Library/LaunchAgents/`
+### use common sense 
+Look for files with the identifier of the app in the usual places:
+`~/Library/Preferences/`
+`~/Library/Application Support/`
+`/Library/Application Support/`
+`/Library/LaunchDaemons/`
+`/Library/LaunchAgents/`
+`~/Library/Saved Application State/'
+etc
+
+### search for folders with the app name or identifier
+Usually apps will create folders with the app name or identifier. Off-course there are exceptions.
+try the `find` command like this:
+`find ~/Library/ -iname "*firefox*" -type d -print `
+(search in my home Library folder, for (case-**i**nsensitive)**name** that contains firefox , of type **D**irectory and print this to your terminal)
+
+### Use a tool to track all files created at first use
+Users of JAMF Pro will know [**Jamf Composer**](https://www.jamf.com/products/jamf-composer/) which can use [snapshots](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Taking_Snapshots.html) or [Monitoring the filesystem](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Monitoring_the_File_System.html)
+
+[**FSMonitor**](https://fsmonitor.com) that has a free 14 day trial available.
+
+If you have **Xcode**, that has the **Instruments** tool included which can [monitor file events](https://help.apple.com/instruments/mac/11.0/index.html?localePath=en.lproj#/dev6983c7c4) for a specific app.
+
+Keep in mind that some files or folders will only be created by an app in specific situations; like looking for updates, installing app extensions, configuring plug-ins, etc.
+
+
 
