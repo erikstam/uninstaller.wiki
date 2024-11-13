@@ -27,19 +27,23 @@ Typical examples are preference files, caches, and possibly `Application Support
 You can trace these manually in several ways:
 ### use common sense 
 Look for files with the identifier of the app in the usual places:
-`~/Library/Preferences/`
-`~/Library/Application Support/`
-`/Library/Application Support/`
-`/Library/LaunchDaemons/`
-`/Library/LaunchAgents/`
-`~/Library/Saved Application State/'
-etc
+* `~/Library/Preferences/`
+* `~/Library/Application Support/`
+* `/Library/Application Support/`
+* `/Library/LaunchDaemons/`
+* `/Library/LaunchAgents/`
+* `~/Library/Saved Application State/`
+* etc
 
 ### search for folders with the app name or identifier
 Usually apps will create folders with the app name or identifier. Off-course there are exceptions.
-try the `find` command like this:
+
+Try the `find` command like this:
+
 `find ~/Library/ -iname "*firefox*" -type d -print `
 (search in my home Library folder, for (case-**i**nsensitive)**name** that contains firefox , of type **D**irectory and print this to your terminal)
+
+This command may take several minutes to complete. Use the `man find` page to read more help on using the `find` command
 
 ### Use a tool to track all files created at first use
 Users of JAMF Pro will know [**Jamf Composer**](https://www.jamf.com/products/jamf-composer/) which can use [snapshots](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Taking_Snapshots.html) or [Monitoring the filesystem](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Monitoring_the_File_System.html)
