@@ -45,3 +45,6 @@ jamfconnect)
       preflightCommand+=("/usr/local/bin/authchanger -reset")
       ;;
 ```
+
+If you want to collaborate, please file a Pull Request (PR) for a label.
+If you need some examples : follow the guidance of the Installomator project <https://github.com/Installomator/Installomator/wiki/GitHub-howto-create-PRs>
