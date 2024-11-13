@@ -1,4 +1,6 @@
-Just like [**Installomator**](https://github.com/Installomator/Installomator) you can add your own labels for software you want to uninstall. Add your softwaretitle as separate file to the labels folder and run the `assemble.sh` script to generate a new uninstaller script to the build folder. Many thanks to the installomator-team for the separate labels mechanism and assemble script.
+Just like [**Installomator**](https://github.com/Installomator/Installomator) you can add your own labels for software you want to uninstall. 
+Add your softwaretitle as separate file to the labels folder and run the `assemble.sh` script to generate a new uninstaller script to the build folder. 
+Many thanks to the installomator-team for the separate labels mechanism and assemble script.
 
 You can use these variables in your own label script:
 ## Variables
@@ -45,6 +47,6 @@ jamfconnect)
       preflightCommand+=("/usr/local/bin/authchanger -reset")
       ;;
 ```
-
+## Pull Request
 If you want to collaborate, please file a Pull Request (PR) for a label.
-If you need some examples : follow the guidance of the Installomator project <https://github.com/Installomator/Installomator/wiki/GitHub-howto-create-PRs>
+If you need some help to create PR's: follow the guidance of the Installomator project <https://github.com/Installomator/Installomator/wiki/GitHub-howto-create-PRs> 
