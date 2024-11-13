@@ -46,6 +46,8 @@ Forgot package 'org.mozilla.firefox' on '/'.
 
 On the 19th of june 2023, Erik Stam and Sander Schram presented about this uninstaller script during the Dutch Macadmin meeting. The PDF of the [Uninstaller Presentation.pdf](https://github.com/erikstam/uninstaller/blob/main/Uninstaller%20Presentation.pdf) is included in this repo.
 
+Please see the wiki pages on the right for more details
+
 
 # Can i help by adding new software labels?
 
