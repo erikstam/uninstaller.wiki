@@ -1,5 +1,6 @@
 Just like [**Installomator**](https://github.com/Installomator/Installomator) you can add your own labels for software you want to uninstall. 
-Add your softwaretitle as separate file to the labels folder and run the `assemble.sh` script to generate a new uninstaller script to the build folder. 
+Add your software title as separate file to the labels folder and run the `assemble.sh` script to generate a new uninstaller script to the build folder. 
+Please use the same **label** as the [labels](https://github.com/Installomator/Installomator/tree/main/fragments/labels) in Installomator (if your app is included)
 Many thanks to the installomator-team for the separate labels mechanism and assemble script.
 
 You can use these variables in your own label script:
