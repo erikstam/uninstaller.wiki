@@ -41,6 +41,8 @@ Example output for this command:
 Forgot package 'org.mozilla.firefox' on '/'.
 2024-11-13 21:11:07 Uninstaller Finished
 ```
+# User interface
+There is no user interface from uninstaller.sh by design. It is designed to be triggered from your management tool, typically from the self-service portal. Please send us examples how you implemented the uninstaller.sh in your favorite management tool
 
 # Further info
 
