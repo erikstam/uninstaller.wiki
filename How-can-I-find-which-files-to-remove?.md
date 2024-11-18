@@ -53,7 +53,9 @@ This command may take several minutes to complete. Use the `man find` page to re
 ### Use a tool to track all files created at (first) use
 Users of JAMF Pro will know [**Jamf Composer**](https://www.jamf.com/products/jamf-composer/) which can use [snapshots](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Taking_Snapshots.html) or [Monitoring the filesystem](https://learn.jamf.com/en-US/bundle/composer-user-guide-current/page/Monitoring_the_File_System.html)
 
-[**FSMonitor**](https://fsmonitor.com) that has a free 14 day trial available.
+[**FSMonitor**](https://fsmonitor.com) that has a free 14 day trial available and some good [documentation](https://fsmonitor.com/Documentation/).
+
+[**AppZapper**](https://www.appzapper.com/) 'the uninstaller Apple forgot' 5 'zaps' are free.
 
 If you have **Xcode**, that has the **Instruments** tool included which can [monitor file events](https://help.apple.com/instruments/mac/11.0/index.html?localePath=en.lproj#/dev6983c7c4) for a specific app.
 
