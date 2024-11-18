@@ -60,7 +60,8 @@ If you have **Xcode**, that has the **Instruments** tool included which can [mon
 Keep in mind that some files or folders will only be created by an app in specific situations; like looking for updates, installing app extensions, configuring plug-ins, etc.
 
 **Activity Monitor**
+Activity Monitor can track all open files for any process. 
 <img width="969" alt="firefox-open-files" src="https://github.com/user-attachments/assets/34017a62-6022-41d1-b8bb-d514b7d3408f">
-Activity Monitor can track all open files for any process. Most files are shared resources you should NOT remove with uninstaller (example: fonts) but it may find unexpected files or locations.
+Most files are shared resources you should NOT remove with uninstaller (example: fonts) but you may find unexpected files or locations with Activity Montori.
 
 
